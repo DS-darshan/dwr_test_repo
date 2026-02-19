@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dwr PUBLIC
+    "-//GetAhead Limited//DTD Direct Web Remoting 2.0//EN"
+    "http://directwebremoting.org/schema/dwr20.dtd">
+
+<dwr>
+    <allow>
+        
+        <!-- Service 1 -->
+        <create creator="new" javascript="UserService"
+                class="com.example.service.UserService">
+            <param name="scope" value="application"/>
+        </create>
+
+        <!-- Service 2 -->
+        <create creator="spring" javascript="OrderService"
+                class="com.example.service.OrderService">
+            <param name="scope" value="session"/>
+        </create>
+
+    </allow>
+</dwr>
